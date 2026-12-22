@@ -1,7 +1,7 @@
 {
   "notes": "Чтобы заработало, нужно установить обновление, подробнее читай на странице версии или в ленте AniHot App (Доступно для зарегистрированных)",
-  "url_notes": "https://github.com/MrGlany/AniHotAppPC/releases/tag/7.0.3r",
+  "url_notes": "https://github.com/MrGlany/AniHotAppPC/releases/tag/7.0.4r",
   "versions": [
-    ["7.0.3", "39eef125979dfe7884c2c469495fbe3c614a7a34e240c6b3a25614a7d08c5ac7", "https://github.com/MrGlany/AniHotAppPC/releases/download/7.0.3r/7.0.3-windows.zip"]
+    ["7.0.4", "b791f8332eddadd60f35449f9d4d4e27adad014e7ae42070501353853f8dc736", "https://github.com/MrGlany/AniHotAppPC/releases/download/7.0.4r/7.0.4-windows.zip"]
   ]
 }
